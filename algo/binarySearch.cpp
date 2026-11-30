@@ -43,4 +43,5 @@ If the target is larger, it eliminates the lower half and searches the right sid
 This halving process repeats until the target is found or the search space is exhausted. Because it relies on the sorted order of elements to eliminate half of the remaining options in each step, binary search requires the input data to be pre-sorted to function correctly. 
 
 
+
 */

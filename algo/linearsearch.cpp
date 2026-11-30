@@ -19,7 +19,7 @@ int main(){
     
     int result =linearSearch(numbers, target);
     if(result != -1){
-        cout<<"Element fount at index: "<<result+1<< endl;
+        cout<<target<<" found at index: "<<result<< endl;
     }else{
 
         cout<<"Element not found: "<<endl;

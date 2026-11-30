@@ -9,3 +9,4 @@ By default, the standard dir command hides certain system and hidden configurati
 
 Session hijacking (also known as cookie hijacking or TCP hijacking) is a cyberattack where an unauthorized person steals or intercepts a valid session token or ID to impersonate a legitimate user on a website, application, or network.
 Once logged in, the user receives a unique session token (like an HTTP cookie) that tells the server they are already authenticated. If an attacker steals that token, they can use it to take over the active account without needing a password or multi-factor authentication (MFA) code.
+
